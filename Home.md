@@ -11,3 +11,7 @@ The DFT returns the spectrum, or more accurately the frequency content of the si
 
 The goal of this project is to implement a real time spectrum analyzer in C++, which takes in microphone data and displays the FFTW DFT spectrum in real time using an openGL based display and UI. 
 
+## Basic Signal Flow Diagram for the Project
+ 
+### 
+The functionality of the project at a high level can be easily understood through a basic signal flow diagram, which illustrates how the data is moving between input and output. 
