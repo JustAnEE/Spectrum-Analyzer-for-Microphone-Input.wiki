@@ -9,5 +9,5 @@ A spectrum is typically understood to be the Fourier transform of a signal, or s
 
 The DFT returns the spectrum, or more accurately the frequency content of the signal under analysis. The frequency content of a signal refers to the sinusoids of varying frequencies and amplitudes which can be synthesized to construct the signal. The magnitude of the DFT is typically what is referred to as the spectrum of the signal. A plot of this spectrum will show the component frequencies of the signal, and how present or strong that component frequency is in the signal. By viewing the spectrum one can unearth many properties about the signal which are otherwise not intuitive in the time domain -- such as exactly which frequencies are contributing to noise, which frequencies contribute most to the signal and many other properties can be intuited from the spectrum. 
 
-The goal of this project is to implement a real time spectrum analyzer in C++, which takes in microphone data and displays the DFT spectrum in real time. 
+The goal of this project is to implement a real time spectrum analyzer in C++, which takes in microphone data and displays the FFTW DFT spectrum in real time using an openGL based display and UI. 
 
