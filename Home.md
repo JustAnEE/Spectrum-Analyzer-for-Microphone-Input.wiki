@@ -15,3 +15,6 @@ The goal of this project is to implement a real time spectrum analyzer in C++, w
  
 ### 
 The functionality of the project at a high level can be easily understood through a basic signal flow diagram, which illustrates how the data is moving between input and output. 
+
+![signalflow](https://user-images.githubusercontent.com/59333964/168304272-fd806229-b589-4a01-87c2-0e44e65d80b4.png)
+
