@@ -22,6 +22,13 @@ The data read in is unsigned 8 bit integers with values from 0-255 and this data
 
 ![DFT](https://user-images.githubusercontent.com/59333964/168327539-7cdce83e-319d-4a81-9fe0-5c57864a6f6e.PNG)
 
+$$
+\begin{align}
+X[k] &= \sum_{n=0}^{N-1} x[n] e^{-j2\pi k n/ N} \\
+& = \text{bruh} 
+\end{align} 
+$$
+
 Note that the 0th index of the DFT is the running sum of all samples fed to the DFT. Since the data being read in is unsigned, this would result in a large 0-index component of the DFT when physically the signal may have no 0Hz component -- the human voice for example should not have any significant spectral component at 0Hz. 
 
 After this subtraction, the buffer may be further pre-processed with optional detrending or windowing functions. Detrending refers to the manual deletion of the 0th index of the DFT before passing the data to the DFT. Since the 0-th index of the DFT is the running sum over all of the samples, the detrending function will subtract this sum from the signal in order to remove the 0Hz component. This is often done since the DC component of a signal is often of little interest, and can make it difficult to observe other peaks in the spectrum. Windowing can be performed as well. Windowing is often done to combat a DFT phenomena known as spectral leakage. Spectral leakage occurs when a non-integer number of periods of the input signal are passed to the DFT and results in spectral content "bleeding" into other bins. Windowing forces signals to be periodic before taking the DFT and can greatly reduce spectral leakage. The windows implemented as of now are the Hamming, Blackman and Barlett windows. Note that for input data approximating or quite close to periodic phenomena should not be windowed. The last bit of pre-processing involves multiplying each element of the input data by (-1) to the power of the index of the data. This is a common trick when implementing the DFT, and the reason why it's done is because of how the FFT returns spectral information. 
