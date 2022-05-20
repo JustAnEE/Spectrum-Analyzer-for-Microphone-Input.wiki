@@ -22,12 +22,6 @@ The data read in is unsigned 8 bit integers with values from 0-255 and this data
 
 ![DFT](https://user-images.githubusercontent.com/59333964/168327539-7cdce83e-319d-4a81-9fe0-5c57864a6f6e.PNG)
 
-$$
-\begin{align}
-X[k] &= \sum_{n=0}^{N-1} x[n] e^{-j2\pi k n/ N} \\
-& = \text{bruh} 
-\end{align} 
-$$
 
 Note that the 0th index of the DFT is the running sum of all samples fed to the DFT. Since the data being read in is unsigned, this would result in a large 0-index component of the DFT when physically the signal may have no 0Hz component -- the human voice for example should not have any significant spectral component at 0Hz. 
 
